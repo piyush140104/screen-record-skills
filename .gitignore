@@ -1,0 +1,29 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dependencies
+node_modules/
+
+# Generated artifacts
+test-results/
+output/
+*.webm
+*.mp4
+*.aiff
+*.mp3
+*.wav
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Playwright browser binaries (downloaded on install)
+.cache/
+.playwright/

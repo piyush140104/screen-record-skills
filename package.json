@@ -1,0 +1,23 @@
+{
+  "name": "screen-record-skill",
+  "version": "0.1.0",
+  "description": "Claude Code skill: scripted browser-walkthrough videos with ElevenLabs voiceover, music, click SFX, and burned-in subtitles.",
+  "type": "module",
+  "main": "engine.mjs",
+  "scripts": {
+    "demo": "node examples/community-demo.mjs",
+    "postinstall": "playwright install chromium --with-deps || playwright install chromium"
+  },
+  "exports": {
+    ".": "./engine.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "playwright": "^1.49.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
